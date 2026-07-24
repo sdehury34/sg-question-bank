@@ -18,6 +18,15 @@
     "slug": "tangent-to-cubic-curve"
   },
   {
+    "title": "Solving 2sin\u00b2\u03b8 \u2212 sin\u03b8 \u2212 1 = 0 for 0\u00b0 \u2264 \u03b8 \u2264 360\u00b0",
+    "subject": "amath",
+    "topic": "Trigonometric Equations",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-25",
+    "slug": "trig-equation-quadratic-in-sine"
+  },
+  {
     "title": "Mass of copper deposited during electrolysis of copper sulfate solution",
     "subject": "chemistry",
     "topic": "Electrolysis",
@@ -25,6 +34,15 @@
     "difficulty": "Medium",
     "date": "2026-07-07",
     "slug": "electrolysis-mass-copper-deposited"
+  },
+  {
+    "title": "Finding empirical formula from percentage composition",
+    "subject": "chemistry",
+    "topic": "The Mole Concept",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-25",
+    "slug": "empirical-formula-from-percentage-composition"
   },
   {
     "title": "Mass of CO\u2082 produced from decomposing 10 g of calcium carbonate",
@@ -63,6 +81,15 @@
     "slug": "binary-search-max-comparisons"
   },
   {
+    "title": "Number of swaps performed by bubble sort on [5, 1, 4, 2, 8]",
+    "subject": "data-structures",
+    "topic": "Sorting Algorithms",
+    "level": "Poly / University",
+    "difficulty": "Medium",
+    "date": "2026-07-25",
+    "slug": "bubble-sort-number-of-swaps"
+  },
+  {
     "title": "Evaluating a postfix expression using a stack",
     "subject": "data-structures",
     "topic": "Stacks and Queues",
@@ -81,6 +108,15 @@
     "slug": "cosine-rule-finding-a-side"
   },
   {
+    "title": "Finding the equation of the perpendicular bisector of a line segment",
+    "subject": "emath",
+    "topic": "Coordinate Geometry",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-25",
+    "slug": "perpendicular-bisector-of-line-segment"
+  },
+  {
     "title": "Solving x\u00b2 \u2212 6x + 2 = 0 by completing the square",
     "subject": "emath",
     "topic": "Quadratic Equations",
@@ -97,6 +133,15 @@
     "difficulty": "Hard",
     "date": "2026-07-05",
     "slug": "speed-distance-quadratic-word-problem"
+  },
+  {
+    "title": "Finding the angle between two lines using direction vectors",
+    "subject": "h2-math",
+    "topic": "Vectors",
+    "level": "A-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-25",
+    "slug": "angle-between-two-lines-vectors"
   },
   {
     "title": "Geometric series \u2014 finding the least n for S\u2099 to exceed 11.9",
