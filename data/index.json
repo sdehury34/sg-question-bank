@@ -18,6 +18,15 @@
     "slug": "tangent-to-cubic-curve"
   },
   {
+    "title": "Solving 2sin\u00b2\u03b8 \u2212 cos\u03b8 \u2212 1 = 0 for 0\u00b0 \u2264 \u03b8 \u2264 360\u00b0",
+    "subject": "amath",
+    "topic": "Trigonometric Equations",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-27",
+    "slug": "trigonometric-equation-quadratic-in-cosine"
+  },
+  {
     "title": "Mass of copper deposited during electrolysis of copper sulfate solution",
     "subject": "chemistry",
     "topic": "Electrolysis",
@@ -25,6 +34,15 @@
     "difficulty": "Medium",
     "date": "2026-07-07",
     "slug": "electrolysis-mass-copper-deposited"
+  },
+  {
+    "title": "Calculating enthalpy change of combustion of methane using bond energies",
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-27",
+    "slug": "enthalpy-change-bond-energies-methane-combustion"
   },
   {
     "title": "Mass of CO\u2082 produced from decomposing 10 g of calcium carbonate",
@@ -61,6 +79,15 @@
     "difficulty": "Medium",
     "date": "2026-07-01",
     "slug": "binary-search-max-comparisons"
+  },
+  {
+    "title": "Finding the height and in-order traversal of a BST built by insertion",
+    "subject": "data-structures",
+    "topic": "Binary Search Trees",
+    "level": "Poly / University",
+    "difficulty": "Medium",
+    "date": "2026-07-27",
+    "slug": "bst-insertion-height-inorder-traversal"
   },
   {
     "title": "Evaluating a postfix expression using a stack",
@@ -115,6 +142,24 @@
     "difficulty": "Medium",
     "date": "2026-07-07",
     "slug": "integration-by-parts-x-e2x"
+  },
+  {
+    "title": "Shortest distance from a point to a line in vector form",
+    "subject": "h2-math",
+    "topic": "Vectors",
+    "level": "A-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-27",
+    "slug": "vectors-shortest-distance-point-to-line"
+  },
+  {
+    "title": "Final temperature when mixing hot and cold water (calorimetry)",
+    "subject": "physics",
+    "topic": "Thermal Physics \u2014 Specific Heat Capacity",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-27",
+    "slug": "calorimetry-mixing-water-final-temperature"
   },
   {
     "title": "Free fall \u2014 time and impact speed of a ball dropped from 45 m",
