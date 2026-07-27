@@ -9,6 +9,15 @@
     "slug": "binomial-term-independent-of-x"
   },
   {
+    "title": "Finding constants a and b in a cubic using the factor and remainder theorems",
+    "subject": "amath",
+    "topic": "Factor Theorem",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-28",
+    "slug": "factor-theorem-finding-a-and-b"
+  },
+  {
     "title": "Equation of the tangent to y = x\u00b3 \u2212 4x + 1 at x = 2",
     "subject": "amath",
     "topic": "Differentiation",
@@ -34,6 +43,15 @@
     "difficulty": "Easy",
     "date": "2026-07-03",
     "slug": "mole-calculation-caco3-decomposition"
+  },
+  {
+    "title": "Percentage yield of ethanol from fermentation of glucose",
+    "subject": "chemistry",
+    "topic": "Percentage Yield and Purity",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-28",
+    "slug": "percentage-yield-ethanol-fermentation"
   },
   {
     "title": "Finding the concentration of NaOH from titration results",
@@ -63,6 +81,15 @@
     "slug": "binary-search-max-comparisons"
   },
   {
+    "title": "Number of swaps needed to bubble sort the array [5, 1, 4, 2, 8]",
+    "subject": "data-structures",
+    "topic": "Sorting Algorithms",
+    "level": "Poly / University",
+    "difficulty": "Medium",
+    "date": "2026-07-28",
+    "slug": "bubble-sort-number-of-swaps"
+  },
+  {
     "title": "Evaluating a postfix expression using a stack",
     "subject": "data-structures",
     "topic": "Stacks and Queues",
@@ -81,6 +108,15 @@
     "slug": "cosine-rule-finding-a-side"
   },
   {
+    "title": "Probability that two balls drawn without replacement are the same colour",
+    "subject": "emath",
+    "topic": "Probability",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-28",
+    "slug": "probability-two-balls-same-colour-no-replacement"
+  },
+  {
     "title": "Solving x\u00b2 \u2212 6x + 2 = 0 by completing the square",
     "subject": "emath",
     "topic": "Quadratic Equations",
@@ -97,6 +133,15 @@
     "difficulty": "Hard",
     "date": "2026-07-05",
     "slug": "speed-distance-quadratic-word-problem"
+  },
+  {
+    "title": "Finding the cube roots of 8i using de Moivre's theorem",
+    "subject": "h2-math",
+    "topic": "Complex Numbers",
+    "level": "A-Level",
+    "difficulty": "Hard",
+    "date": "2026-07-28",
+    "slug": "cube-roots-of-8i-de-moivre"
   },
   {
     "title": "Geometric series \u2014 finding the least n for S\u2099 to exceed 11.9",
