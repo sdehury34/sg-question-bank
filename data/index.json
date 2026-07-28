@@ -9,6 +9,15 @@
     "slug": "binomial-term-independent-of-x"
   },
   {
+    "title": "Partial fractions with a repeated linear factor (3x\u00b2 \u2212 3x + 3)/((x+1)(x\u22122)\u00b2)",
+    "subject": "amath",
+    "topic": "Partial Fractions",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-29",
+    "slug": "partial-fractions-repeated-linear-factor"
+  },
+  {
     "title": "Equation of the tangent to y = x\u00b3 \u2212 4x + 1 at x = 2",
     "subject": "amath",
     "topic": "Differentiation",
@@ -36,6 +45,15 @@
     "slug": "mole-calculation-caco3-decomposition"
   },
   {
+    "title": "Effect of concentration on rate using the sodium thiosulfate \"disappearing cross\" experiment",
+    "subject": "chemistry",
+    "topic": "Rate of Reaction",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-29",
+    "slug": "rate-of-reaction-thiosulfate-concentration"
+  },
+  {
     "title": "Finding the concentration of NaOH from titration results",
     "subject": "chemistry",
     "topic": "Acids, Bases and Titration",
@@ -61,6 +79,15 @@
     "difficulty": "Medium",
     "date": "2026-07-01",
     "slug": "binary-search-max-comparisons"
+  },
+  {
+    "title": "Counting swaps in bubble sort with early termination on [5, 1, 4, 2, 8]",
+    "subject": "data-structures",
+    "topic": "Sorting Algorithms",
+    "level": "Poly / University",
+    "difficulty": "Medium",
+    "date": "2026-07-29",
+    "slug": "bubble-sort-swap-count"
   },
   {
     "title": "Evaluating a postfix expression using a stack",
@@ -117,6 +144,15 @@
     "slug": "integration-by-parts-x-e2x"
   },
   {
+    "title": "Shortest distance from a point to a line in 3D vector form",
+    "subject": "h2-math",
+    "topic": "Vectors",
+    "level": "A-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-29",
+    "slug": "vector-distance-point-to-line"
+  },
+  {
     "title": "Free fall \u2014 time and impact speed of a ball dropped from 45 m",
     "subject": "physics",
     "topic": "Kinematics",
@@ -133,6 +169,15 @@
     "difficulty": "Medium",
     "date": "2026-07-07",
     "slug": "moments-balancing-metre-rule"
+  },
+  {
+    "title": "Common velocity and kinetic energy loss in a perfectly inelastic trolley collision",
+    "subject": "physics",
+    "topic": "Momentum",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-07-29",
+    "slug": "momentum-conservation-inelastic-collision"
   },
   {
     "title": "Current in a combined series\u2013parallel resistor circuit",
