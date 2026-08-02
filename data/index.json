@@ -9,6 +9,15 @@
     "slug": "binomial-term-independent-of-x"
   },
   {
+    "title": "Finding unknown constants using the factor and remainder theorem",
+    "subject": "amath",
+    "topic": "Remainder and Factor Theorem",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-03",
+    "slug": "factor-remainder-theorem-unknown-constants"
+  },
+  {
     "title": "Equation of the tangent to y = x\u00b3 \u2212 4x + 1 at x = 2",
     "subject": "amath",
     "topic": "Differentiation",
@@ -34,6 +43,15 @@
     "difficulty": "Easy",
     "date": "2026-07-03",
     "slug": "mole-calculation-caco3-decomposition"
+  },
+  {
+    "title": "Average rate of reaction from hydrogen gas produced by magnesium and HCl",
+    "subject": "chemistry",
+    "topic": "Rate of Reaction",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-03",
+    "slug": "rate-of-reaction-magnesium-hydrochloric-acid"
   },
   {
     "title": "Finding the concentration of NaOH from titration results",
@@ -117,6 +135,15 @@
     "slug": "integration-by-parts-x-e2x"
   },
   {
+    "title": "Finding the foot of perpendicular from a point to a line (vectors)",
+    "subject": "h2-math",
+    "topic": "Vectors \u2014 Lines",
+    "level": "A-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-03",
+    "slug": "vector-foot-of-perpendicular-to-line"
+  },
+  {
     "title": "Free fall \u2014 time and impact speed of a ball dropped from 45 m",
     "subject": "physics",
     "topic": "Kinematics",
@@ -135,6 +162,15 @@
     "slug": "moments-balancing-metre-rule"
   },
   {
+    "title": "Work done, power output and efficiency of a motor lifting a load",
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-03",
+    "slug": "motor-lifting-load-work-power-efficiency"
+  },
+  {
     "title": "Current in a combined series\u2013parallel resistor circuit",
     "subject": "physics",
     "topic": "DC Circuits",
@@ -142,6 +178,15 @@
     "difficulty": "Medium",
     "date": "2026-07-04",
     "slug": "series-parallel-resistor-circuit"
+  },
+  {
+    "title": "Predicting the output of a Python dictionary using get() with a default value",
+    "subject": "programming",
+    "topic": "Dictionaries and Hash Maps",
+    "level": "Poly / University",
+    "difficulty": "Easy",
+    "date": "2026-08-03",
+    "slug": "python-dict-get-default-output"
   },
   {
     "title": "Predicting the output of Python list slicing",
