@@ -18,6 +18,15 @@
     "slug": "tangent-to-cubic-curve"
   },
   {
+    "title": "Solving 2cos\u00b2x \u2212 sinx \u2212 1 = 0 for 0\u00b0 \u2264 x \u2264 360\u00b0",
+    "subject": "amath",
+    "topic": "Trigonometric Equations",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-04",
+    "slug": "trig-equation-quadratic-in-sinx"
+  },
+  {
     "title": "Mass of copper deposited during electrolysis of copper sulfate solution",
     "subject": "chemistry",
     "topic": "Electrolysis",
@@ -63,6 +72,15 @@
     "slug": "binary-search-max-comparisons"
   },
   {
+    "title": "Counting key comparisons in insertion sort on [8, 4, 6, 2, 9, 1]",
+    "subject": "data-structures",
+    "topic": "Sorting Algorithms",
+    "level": "Poly / University",
+    "difficulty": "Medium",
+    "date": "2026-08-04",
+    "slug": "insertion-sort-comparison-count"
+  },
+  {
     "title": "Evaluating a postfix expression using a stack",
     "subject": "data-structures",
     "topic": "Stacks and Queues",
@@ -99,6 +117,15 @@
     "slug": "speed-distance-quadratic-word-problem"
   },
   {
+    "title": "Finding p and q given that z = 3 + 4i is a root of z\u00b2 + pz + q = 0",
+    "subject": "h2-math",
+    "topic": "Complex Numbers",
+    "level": "A-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-04",
+    "slug": "complex-roots-quadratic-real-coefficients"
+  },
+  {
     "title": "Geometric series \u2014 finding the least n for S\u2099 to exceed 11.9",
     "subject": "h2-math",
     "topic": "Sequences and Series",
@@ -115,6 +142,15 @@
     "difficulty": "Medium",
     "date": "2026-07-07",
     "slug": "integration-by-parts-x-e2x"
+  },
+  {
+    "title": "Speed at the bottom of a slope with friction using energy conservation",
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-04",
+    "slug": "energy-conservation-slope-with-friction"
   },
   {
     "title": "Free fall \u2014 time and impact speed of a ball dropped from 45 m",
@@ -142,6 +178,15 @@
     "difficulty": "Medium",
     "date": "2026-07-04",
     "slug": "series-parallel-resistor-circuit"
+  },
+  {
+    "title": "Finding the first non-repeating character in a string using a dictionary",
+    "subject": "programming",
+    "topic": "Dictionaries and Hashing",
+    "level": "Poly / University",
+    "difficulty": "Easy",
+    "date": "2026-08-04",
+    "slug": "first-non-repeating-character-dictionary"
   },
   {
     "title": "Predicting the output of Python list slicing",
