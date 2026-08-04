@@ -9,6 +9,15 @@
     "slug": "binomial-term-independent-of-x"
   },
   {
+    "title": "Solving simultaneous equations \u2014 line y = 2x + 1 and x\u00b2 + y\u00b2 = 34",
+    "subject": "amath",
+    "topic": "Simultaneous Equations",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-05",
+    "slug": "simultaneous-equations-line-circle"
+  },
+  {
     "title": "Equation of the tangent to y = x\u00b3 \u2212 4x + 1 at x = 2",
     "subject": "amath",
     "topic": "Differentiation",
@@ -36,6 +45,15 @@
     "slug": "mole-calculation-caco3-decomposition"
   },
   {
+    "title": "Identifying the oxidising and reducing agent in the MnO4- + Fe2+ reaction",
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "level": "A-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-05",
+    "slug": "redox-oxidation-states-mno4-fe2"
+  },
+  {
     "title": "Finding the concentration of NaOH from titration results",
     "subject": "chemistry",
     "topic": "Acids, Bases and Titration",
@@ -61,6 +79,15 @@
     "difficulty": "Medium",
     "date": "2026-07-01",
     "slug": "binary-search-max-comparisons"
+  },
+  {
+    "title": "In-order traversal and height of a binary search tree after sequential insertions",
+    "subject": "data-structures",
+    "topic": "Binary Search Trees",
+    "level": "Poly / University",
+    "difficulty": "Medium",
+    "date": "2026-08-05",
+    "slug": "bst-insertion-inorder-height"
   },
   {
     "title": "Evaluating a postfix expression using a stack",
@@ -117,6 +144,15 @@
     "slug": "integration-by-parts-x-e2x"
   },
   {
+    "title": "Shortest distance from a point to a line in vector form",
+    "subject": "h2-math",
+    "topic": "Vectors",
+    "level": "A-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-05",
+    "slug": "vector-distance-point-to-line"
+  },
+  {
     "title": "Free fall \u2014 time and impact speed of a ball dropped from 45 m",
     "subject": "physics",
     "topic": "Kinematics",
@@ -133,6 +169,15 @@
     "difficulty": "Medium",
     "date": "2026-07-07",
     "slug": "moments-balancing-metre-rule"
+  },
+  {
+    "title": "Calculating total pressure on a diver at depth in seawater",
+    "subject": "physics",
+    "topic": "Pressure",
+    "level": "O-Level",
+    "difficulty": "Medium",
+    "date": "2026-08-05",
+    "slug": "pressure-at-depth-diver"
   },
   {
     "title": "Current in a combined series\u2013parallel resistor circuit",
